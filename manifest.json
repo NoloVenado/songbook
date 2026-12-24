@@ -1,1 +1,1 @@
-{"name": "PV Songbook", "short_name": "Songbook", "start_url": "./", "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "icons": [{"src": "icono-512.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "PV Songbook", "short_name": "Songbook", "start_url": "./", "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "icons": [{"src": "pv-512.png", "sizes": "512x512", "type": "image/png"}]}
